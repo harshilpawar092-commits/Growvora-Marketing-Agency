@@ -1,0 +1,202 @@
+@import '../../styles/base/variables';
+@import '../../styles/base/mixins';
+
+.footer {
+  background: #090909;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 100px 0 36px;
+  margin-top: auto;
+  position: relative;
+  z-index: 2;
+  
+  .footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1.2fr;
+    gap: 60px;
+    margin-bottom: 80px;
+    
+    @include responsive(tablet) {
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+    }
+    @include responsive(mobile) {
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+  }
+  
+  .footer-brand {
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: $font-heading;
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: #F5F5F0;
+      margin-bottom: 24px;
+      
+      .brand-dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: $accent-growth;
+        box-shadow: 0 0 10px $accent-growth;
+      }
+
+      img {
+        height: 48px;
+        width: auto;
+      }
+    }
+    
+    p {
+      color: #8A8A8A;
+      margin-bottom: 32px;
+      max-width: 420px;
+      font-size: 15px;
+      line-height: 1.7;
+    }
+    
+    .social-links {
+      display: flex;
+      gap: 16px;
+      
+      a {
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.04);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        @include flex-center;
+        color: #F5F5F0;
+        font-size: 18px;
+        transition: $transition-base;
+        
+        &:hover {
+          background: $accent-growth;
+          color: #090909;
+          border-color: $accent-growth;
+          transform: translateY(-3px);
+          box-shadow: 0 0 20px rgba(198, 255, 59, 0.35);
+        }
+      }
+    }
+  }
+  
+  .footer-links {
+    h4 {
+      font-family: $font-heading;
+      font-size: 18px;
+      font-weight: 700;
+      color: #F5F5F0;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 28px;
+    }
+    
+    ul {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      
+      a {
+        font-family: $font-editorial;
+        font-size: 14px;
+        color: #8A8A8A;
+        letter-spacing: 0.04em;
+        transition: $transition-base;
+        
+        &:hover {
+          color: $accent-growth;
+          transform: translateX(4px);
+        }
+      }
+    }
+  }
+  
+  .footer-contact {
+    h4 {
+      font-family: $font-heading;
+      font-size: 18px;
+      font-weight: 700;
+      color: #F5F5F0;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 28px;
+    }
+    
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 18px;
+      color: #8A8A8A;
+      font-family: $font-editorial;
+      font-size: 14px;
+      
+      svg {
+        color: $accent-growth;
+        font-size: 18px;
+        flex-shrink: 0;
+      }
+    }
+  }
+  
+  .footer-bottom {
+    padding-top: 32px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #555555;
+    font-family: $font-editorial;
+    font-size: 12px;
+    letter-spacing: 0.06em;
+    gap: 16px;
+    flex-wrap: wrap;
+
+    @include responsive(mobile) {
+      flex-direction: column;
+      gap: 12px;
+      text-align: center;
+    }
+
+    .developer-credit {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: #777777;
+      font-size: 12px;
+      letter-spacing: 0.04em;
+      text-transform: none;
+
+      .coderboyz-link {
+        color: $accent-growth;
+        font-weight: 600;
+        text-decoration: none;
+        transition: all 0.2s ease;
+
+        &:hover {
+          color: #FFFFFF;
+          text-decoration: underline;
+          text-shadow: 0 0 10px rgba(198, 255, 59, 0.5);
+        }
+      }
+    }
+
+    .footer-admin-link {
+      font-size: 11px;
+      color: #444444;
+      text-decoration: none;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      transition: color 0.2s ease;
+
+      &:hover {
+        color: $accent-growth;
+      }
+    }
+  }
+}

@@ -1,0 +1,59 @@
+// GROWTH IN MOTION Palette
+$bg-black: #090909;
+$surface-dark: #111111;
+$surface-elevated: #181818;
+$surface-card: rgba(255, 255, 255, 0.03);
+
+$accent-growth: #C6FF3B; // Electric Growth Green
+$accent-growth-glow: rgba(198, 255, 59, 0.35);
+
+$text-light: #F5F5F0;
+$text-muted: #8A8A8A;
+$text-dim: #555555;
+
+$border-subtle: rgba(255, 255, 255, 0.08);
+$border-accent: rgba(198, 255, 59, 0.3);
+
+// Legacy variable aliases mapped to the new theme for seamless backwards compatibility
+$primary-green: $accent-growth;
+$primary-green-dark: #9acc15;
+$primary-blue: #C6FF3B;
+$primary-blue-dark: #9acc15;
+
+$accent-purple: #9D7BFF;
+$accent-pink: #FF3366;
+$accent-orange: #FF9900;
+$accent-cyan: #00F0FF;
+
+$dark-navy: #090909;
+$text-primary: $text-light;
+$text-secondary: $text-muted;
+
+$white: #FFFFFF;
+$background: $bg-black;
+$border-light: $border-subtle;
+
+$success: $accent-growth;
+$error: #FF4444;
+$warning: #FFBB00;
+
+$primary-gradient: linear-gradient(135deg, $accent-growth 0%, #FFFFFF 100%);
+$logo-gradient: linear-gradient(135deg, $accent-growth, #00F0FF, #9D7BFF);
+
+$shadow-sm: 0 4px 20px rgba(0, 0, 0, 0.5);
+$shadow-md: 0 10px 30px rgba(0, 0, 0, 0.7);
+$shadow-lg: 0 20px 60px rgba(0, 0, 0, 0.9);
+$shadow-glow: 0 0 30px $accent-growth-glow;
+
+$border-radius-sm: 4px;
+$border-radius-md: 12px;
+$border-radius-lg: 20px;
+$border-radius-pill: 100px;
+
+$font-heading: 'Special Gothic Condensed One', sans-serif;
+$font-editorial: 'Space Grotesk', sans-serif;
+$font-primary: 'Inter', sans-serif;
+
+$transition-base: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+$transition-smooth: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+$transition-bounce: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
